@@ -1,0 +1,61 @@
+Acceptance Criteria cho dự án của bạn
+
+1. Page Navigation
+   User Story
+
+Với vai trò là người dùng,
+tôi muốn điều hướng giữa các trang trên website,
+để tôi có thể truy cập thông tin nhanh chóng.
+
+Acceptance Criteria
+
+- Thanh điều hướng hiển thị đầy đủ trên website
+- Người dùng có thể nhấn vào các menu điều hướng
+- Hệ thống chuyển đúng đến trang tương ứng
+- Trang hiện tại được đánh dấu trạng thái active
+- Điều hướng hoạt động trên desktop và mobile
+
+2. Section Navigation
+   User Story
+
+Với vai trò là người dùng,
+tôi muốn di chuyển đến từng section nội dung trên homepage,
+để tôi dễ dàng theo dõi thông tin.
+
+Acceptance Criteria
+
+- Người dùng có thể nhấn vào menu section
+- Hệ thống cuộn mượt đến section tương ứng
+- Section hiển thị đúng nội dung
+- Navigation highlight đúng section hiện tại
+- Chức năng hoạt động trên nhiều kích thước màn hình
+
+3. Customer Support Chat
+   User Story
+
+Với vai trò là người dùng,
+tôi muốn sử dụng chat hỗ trợ khách hàng,
+để tôi nhận hỗ trợ nhanh chóng.
+
+Acceptance Criteria
+
+- Nút chat hỗ trợ hiển thị trên website
+- Người dùng có thể mở cửa sổ chat
+- Hệ thống chuyển hướng đúng nền tảng chat
+- Chat hỗ trợ hoạt động trên mobile và desktop
+- Người dùng có thể đóng cửa sổ chat
+
+4. Messaging Support
+   User Story
+
+Với vai trò là người dùng,
+tôi muốn liên hệ doanh nghiệp qua nền tảng nhắn tin,
+để tôi trao đổi thông tin thuận tiện hơn.
+
+Acceptance Criteria
+
+- Nút messaging support hiển thị rõ ràng
+- Người dùng có thể mở nền tảng nhắn tin
+- Hệ thống chuyển đúng đến ứng dụng nhắn tin
+- Liên kết hoạt động chính xác trên mobile
+- Người dùng có thể quay lại website dễ dàng

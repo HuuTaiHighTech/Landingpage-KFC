@@ -1,0 +1,86 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"); */
+/* Dọn nhà */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* font size */
+  --h1-size: 72px;
+  --h2-size: 60px;
+  --h3-size: 48px;
+  --subtitle-size: 16px;
+  --content: 18px;
+  /* letter spacing */
+  --letter-spacing-heading-h1: -1.5px;
+  --letter-spacing-heading-h2: -0.5px;
+  --letter-spacing-heading-h3: -1px;
+  --letter-spacing-content: 0.5px;
+  --letter-spacing-subtitle: 0.15px;
+
+  /* line height */
+  --line-height-heading-h1: 1.5;
+  --line-height-heading-h2: 1.4;
+  --line-height-heading-h3: 1.2;
+  --line-height-content: 1.5;
+  --line-height-subtitle: 1.2;
+
+  /* Typography */
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+  /* branding */
+  --primary-color: #a52a2a;
+  /* Text */
+  --text-color: #1f2937;
+  --text-light: #a52a2a;
+  --text-white: #ffffff;
+  /* Background */
+  --bg-color: #ffffff;
+  --bg-lightdark: #a52a2a;
+  --bg-light: #ff0000;
+  --bg-dark: #808080;
+  /* Border */
+  --border-color: #e5e7eb;
+
+  /* State */
+  --success-color: #16a34a;
+  --warning-color: #f59e0b;
+  --error-color: #dc2626;
+  --info-color: #2563eb;
+}
+h1 {
+  font-size: var(--h1-size);
+  font-family: var(--font-heading);
+  letter-spacing: var(--letter-spacing-heading-h1);
+  line-height: var(--line-height-heading-h1);
+}
+
+h2 {
+  font-size: var(--h2-size);
+  font-family: var(--font-heading);
+  letter-spacing: var(--letter-spacing-heading-h2);
+  line-height: var(--line-height-heading-h2);
+}
+
+h3 {
+  font-size: var(--h3-size);
+  font-family: var(--font-heading);
+  letter-spacing: var(--letter-spacing-heading-h3);
+  line-height: var(--line-height-heading-h3);
+}
+
+p {
+  font-size: var(--content);
+  letter-spacing: var(--letter-spacing-content);
+  font-family: var(--font-body);
+  line-height: var(--line-height-content);
+}
+
+.subtitle {
+  font-size: var(--subtitle-size);
+  letter-spacing: var(--letter-spacing-subtitle);
+  font-family: var(--font-body);
+  line-height: var(--line-height-subtitle);
+}

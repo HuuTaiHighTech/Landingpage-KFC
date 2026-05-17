@@ -1,0 +1,6 @@
+g-container = Tỉnh. Ranh giới tỉnh quyết định lãnh thổ rộng đến đâu (max-width) và tỉnh luôn nằm giữa bản đồ quốc gia (margin: 0 auto). Mỗi trang chỉ có một tỉnh.
+g-row = Dãy phố. Trong tỉnh có nhiều dãy phố chạy ngang. Mỗi dãy phố chia lãnh thổ thành các lô đất nằm cạnh nhau. Dãy phố có thể có nhiều, và dãy phố bên trong một lô đất lớn thì vẫn hoàn toàn bình thường (lồng nhau).
+g-col-* = Lô đất. Mỗi lô được cấp theo diện tích, tính trên hệ 12 phần. Lô 4 chiếm 1/3 dãy phố, lô 8 chiếm 2/3. Quan trọng: tổng các lô trong một dãy phố phải đúng 12 — không thừa, không thiếu.
+c-component = Ngôi nhà. Nhà không tự quyết mình nằm ở đâu — đó là việc của lô đất. Nhà chỉ lo thiết kế bên trong: màu tường, số phòng, cửa sổ trông như thế nào. Chính vì vậy cùng một kiểu nhà (c-card) có thể xây trên lô 4, lô 6, hay lô 8 đều được, không cần sửa gì.
+hạn chế của grid đó là muốn thêm 1 ô nữa thì ko thể làm được vì đã set cứng nội dung và biến
+nếu thay đổi thì đổi khá nhiều thứ

@@ -1,5 +1,9 @@
-@import url("./base/reset.css");
-@import url("./base/variables.css");
-@import url("./base/typography.css");
-@import url("./responsive/mobile.css");
+@import url("./core/reset.css");
+@import "../css/core/color.css";
+@import url("./core/typography.css");
+@import url("./Desktop/config.css");
 @import url("./component/header.css");
+@import url("./component/section-navbar.css");
+@import url("./section/intro.css");
+@import url("./section/process.css");
+@import url("./section/menu.css");

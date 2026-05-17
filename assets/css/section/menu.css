@@ -1,0 +1,27 @@
+table {
+  /* width: 100%;
+  border-collapse: collapse; */
+  border: 1px;
+  width: 900px;
+  height: 800px;
+  align: center;
+}
+
+th,
+td {
+  align: right;
+  padding: 16px;
+  border: 1px solid #ddd;
+}
+tr > .c-price {
+  align: right;
+}
+
+th {
+  background: var(--bg-secondary);
+  color: black;
+}
+
+tr td {
+  align: right;
+}

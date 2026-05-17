@@ -1,0 +1,14 @@
+.g-process {
+  border: 2px solid red;
+  background: var(--primary-color);
+  color: var(--text-white);
+}
+/* .g-process h2 {
+  text-align: center;
+} */
+.g-process img {
+  width: 50%;
+}
+ul > li {
+  padding: 0 20px;
+}

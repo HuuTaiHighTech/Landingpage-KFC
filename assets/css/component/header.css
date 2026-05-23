@@ -1,43 +1,81 @@
-.c-header-brand {
-  display: flex;
-  gap: 5px;
-}
-.c-header-brand img {
-  width: 50px;
-  height: 50px;
-  min-width: 50px;
-  max-width: 50px;
-  border: 2px solid red;
-}
-
-.c-header-brand h2 {
-  border: 2px solid red;
-  color: var(--text-branding);
-  font-family: var(--font-heading);
-  font-weight: 700;
-  line-height: var(--line-height-heading-h3);
-  letter-spacing: var(--letter-spacing-heading-h3);
-  white-space: nowrap;
-  padding: 10px 0;
-}
-.g-navbar li {
-  display: inline;
-  margin: 20px 20px;
-  white-space: nowrap;
-  border: 2px solid red;
-  color: var(--text-branding);
-  font-family: var(--font-heading);
-  font-weight: 700;
-  line-height: var(--line-height-heading-h3);
-  letter-spacing: var(--letter-spacing-heading-h3);
-}
-
 header {
+  padding: 26px 0;
+  width: 100%;
   display: flex;
-
-  /* padding: 12px 6.25%; */
-
   justify-content: space-between;
   align-items: center;
-  border: 2px solid blue;
+  box-shadow: 0 4px 8px rgba(36, 35, 35, 0.2);
+  background: white;
+}
+.header_content {
+  width: 70%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header_navbar ul li {
+  /* list-style: none; */
+  display: inline;
+  padding: 0 26px;
+}
+/* trước khi có hiệu ứng */
+.header_navbar li a {
+  position: relative;
+  /* text-decoration: none;
+  color: black; */
+  font-size: 18px;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+/* sau khi có hiệu ứng */
+.header_navbar li a:hover {
+  color: red;
+}
+.header_navbar li a::after {
+  content: "";
+  position: absolute;
+
+  left: 50%;
+  bottom: -6px;
+
+  height: 2px;
+
+  background: red;
+
+  transform: translateX(-50%);
+  width: 0;
+  transition: width 0.3s;
+}
+.header_navbar li a:hover::after {
+  width: 100%;
+}
+/* trạng thái tồn tại */
+.header_navbar li.active a {
+  color: red;
+}
+.header_navbar li.active a::after {
+  width: 100%;
+}
+.header_logo img {
+  height: 40px;
+  width: 40px;
+}
+.header_logo span {
+  font-size: 40px;
+}
+.header_logo a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.header_navbar button {
+  border-radius: 5px;
+  background: red;
+  font-size: 18px;
+  color: white;
+  padding: 5px;
+  /* border: 2px solid red; */
 }
